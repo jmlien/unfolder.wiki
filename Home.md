@@ -1,7 +1,7 @@
 Welcome to the unfolder wiki!
 
-We will use cmake to build the project.
-Read this if you have no idea what cmake is: https://cmake.org/runningcmake/
+We will use **cmake** to build the project.
+* Read this if you have no idea what cmake is: https://cmake.org/runningcmake/
 
 **To compile the code on Unix/Linux/OSX**
 
